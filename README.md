@@ -3,7 +3,7 @@
 Squad 44 中文汉化补丁的一键安装器：**汉化文本 + CJK 字体 + PAK 仓库压缩**，单个 exe 双击即用。
 
 当前版本：**v5.0**（2026-12-13）  
-发布文件：`Squad44汉化补丁_v5.0_一键安装_压缩.exe` — 112,059,768 B  
+发布文件：[Squad44-CN-Patch-v5.0.exe](https://github.com/GT730/s44-cn-patch/releases/download/v5.0/Squad44-CN-Patch-v5.0.exe) — 112,059,768 B  
 SHA-256：`C19D3B870477214DA4106690B8C2BF02A3539F9649CA3B21D637E09989DE0BD4`
 
 ## 功能
@@ -19,7 +19,7 @@ SHA-256：`C19D3B870477214DA4106690B8C2BF02A3539F9649CA3B21D637E09989DE0BD4`
 ## 安装使用
 
 1. 完全退出游戏（包括后台进程）。
-2. 运行 Release 里的 `Squad44汉化补丁_v5.0_一键安装_压缩.exe`。
+2. 运行 [Release v5.0](https://github.com/GT730/s44-cn-patch/releases/tag/v5.0) 里的 `Squad44-CN-Patch-v5.0.exe`（本地构建产物名仍为 `Squad44汉化补丁_v5.0_一键安装_压缩.exe`）。
 3. 确认自动找到的 Paks 目录；找不到就点「更改目录」，选游戏根目录 / PostScriptum / Content / Paks 任意一层。
 4. 勾选「汉化文本补丁」「CJK 字体包」和可选的「仓库压缩」，点「开始」。
 5. 重启游戏生效。
