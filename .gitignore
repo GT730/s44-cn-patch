@@ -1,0 +1,12 @@
+build/
+*.bak
+*.bak_*
+*.bak-*
+*.log
+s44packc.log
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# Release binaries (use GitHub Releases instead)
+Squad44汉化补丁_v5.0_一键安装_压缩.exe
